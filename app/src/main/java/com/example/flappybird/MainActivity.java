@@ -218,7 +218,6 @@ public class MainActivity extends Activity {
 
                 if (prevRight >= birdX && top.x + top.width < birdX) {
                     score++;
-Используйте код с осторожностью.
 if (isArcadeMode && score > bestArcadeScore) {
 bestArcadeScore = score;
 saveProgress();
