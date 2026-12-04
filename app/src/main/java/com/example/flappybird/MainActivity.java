@@ -543,7 +543,7 @@ paint.setColor(Color.rgb(210, 235, 255));
 c.drawText("Нажмите на домик слева для смены мира", boardWidth / 2f, 180, paint);
 if (isArcadeMode) {
 paint.setColor(Color.rgb(70, 145, 220));
-c.drawRoundRect(35, 200, boardWidth - 35, 244, 12, 12);
+c.drawRoundRect(35, 200, boardWidth - 35, 244, 12, 12, paint);
 paint.setColor(Color.WHITE);
 paint.setTextSize(13f);
 c.drawText("Бесконечно • Редкие монеты", boardWidth / 2f, 227, paint);
